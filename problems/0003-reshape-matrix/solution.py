@@ -4,5 +4,5 @@ def reshape_matrix(a: list[list[int|float]], new_shape: tuple[int, int]) -> list
     a= np.array(a)
     if a.size != new_shape[0]* new_shape[1]:
         return []
-    reshaped_matrix = np.reshape(a,new_shape)
+    reshaped_matrix = a.reshape(new_shape)
     return reshaped_matrix.tolist()

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-10T21:20:05.576Z",
+  "generated_at": "2026-11-12T11:51:51.572Z",
   "items": {
     "problem:1": {
       "kind": "problem",
@@ -52,6 +52,45 @@
       "last_pushed_at": "2026-11-10T21:20:04.372Z",
       "language": "python",
       "lines": 8
+    },
+    "problem:5": {
+      "kind": "problem",
+      "id": "5",
+      "title": "Scalar Multiplication of a Matrix",
+      "difficulty": "easy",
+      "category": "Linear Algebra",
+      "url": "https://www.deep-ml.com/problems/5",
+      "path": "problems/0005-scalar-multiplication-of-a-matrix",
+      "first_solved_at": "2026-11-11T20:15:37.271Z",
+      "last_pushed_at": "2026-11-11T20:15:37.271Z",
+      "language": "python",
+      "lines": 5
+    },
+    "problem:8": {
+      "kind": "problem",
+      "id": "8",
+      "title": "Calculate 2x2 Matrix Inverse",
+      "difficulty": "easy",
+      "category": "Linear Algebra",
+      "url": "https://www.deep-ml.com/problems/8",
+      "path": "problems/0008-calculate-2x2-matrix-inverse",
+      "first_solved_at": "2026-11-11T20:40:55.583Z",
+      "last_pushed_at": "2026-11-11T20:40:55.583Z",
+      "language": "python",
+      "lines": 7
+    },
+    "problem:27": {
+      "kind": "problem",
+      "id": "27",
+      "title": "Transformation Matrix from Basis B to C",
+      "difficulty": "easy",
+      "category": "Linear Algebra",
+      "url": "https://www.deep-ml.com/problems/27",
+      "path": "problems/0027-transformation-matrix-from-basis-b-to-c",
+      "first_solved_at": "2026-11-11T20:55:15.321Z",
+      "last_pushed_at": "2026-11-11T20:55:15.321Z",
+      "language": "python",
+      "lines": 5
     }
   }
 }

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-12T11:51:51.572Z",
+  "generated_at": "2026-11-12T11:59:24.356Z",
   "items": {
     "problem:1": {
       "kind": "problem",
@@ -89,6 +89,19 @@
       "path": "problems/0027-transformation-matrix-from-basis-b-to-c",
       "first_solved_at": "2026-11-11T20:55:15.321Z",
       "last_pushed_at": "2026-11-11T20:55:15.321Z",
+      "language": "python",
+      "lines": 5
+    },
+    "problem:83": {
+      "kind": "problem",
+      "id": "83",
+      "title": "Dot Product Calculator",
+      "difficulty": "easy",
+      "category": "Linear Algebra",
+      "url": "https://www.deep-ml.com/problems/83",
+      "path": "problems/0083-dot-product-calculator",
+      "first_solved_at": "2026-11-12T11:59:20.748Z",
+      "last_pushed_at": "2026-11-12T11:59:20.748Z",
       "language": "python",
       "lines": 5
     }

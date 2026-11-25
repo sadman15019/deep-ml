@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-25T06:18:12.264Z",
+  "generated_at": "2026-11-25T07:10:07.406Z",
   "items": {
     "problem:1": {
       "kind": "problem",
@@ -228,6 +228,19 @@
       "last_pushed_at": "2026-11-25T06:18:10.178Z",
       "language": "python",
       "lines": 17
+    },
+    "problem:901": {
+      "kind": "problem",
+      "id": "901",
+      "title": "Implement Dropout from Scratch",
+      "difficulty": "easy",
+      "category": "Pytorch",
+      "url": "https://www.deep-ml.com/problems/901",
+      "path": "problems/0901-implement-dropout-from-scratch",
+      "first_solved_at": "2026-11-25T07:10:06.180Z",
+      "last_pushed_at": "2026-11-25T07:10:06.180Z",
+      "language": "python",
+      "lines": 10
     }
   }
 }

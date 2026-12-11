@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T18:30:23.939Z",
+  "generated_at": "2026-12-11T18:54:43.743Z",
   "items": {
     "problem:1": {
       "kind": "problem",
@@ -332,6 +332,19 @@
       "last_pushed_at": "2026-12-11T18:30:20.512Z",
       "language": "python",
       "lines": 8
+    },
+    "problem:1224": {
+      "kind": "problem",
+      "id": "1224",
+      "title": "Single Linear Neuron Forward",
+      "difficulty": "easy",
+      "category": "Pytorch",
+      "url": "https://www.deep-ml.com/problems/1224",
+      "path": "problems/1224-single-linear-neuron-forward",
+      "first_solved_at": "2026-12-11T18:54:40.288Z",
+      "last_pushed_at": "2026-12-11T18:54:40.288Z",
+      "language": "python",
+      "lines": 14
     }
   }
 }
